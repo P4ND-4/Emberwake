@@ -12,6 +12,7 @@ body{margin:0;background:#10202a;color:#e8dcc4;font:15px Georgia,serif;text-alig
 <div class="s"><canvas id="v" width="960" height="540"></canvas><canvas id="c" width="960" height="540" aria-label="Emberwake game"></canvas></div>
 <p>DualSense: sticks move and look, R1 light, R2 heavy, ○ dodge, L1 parry, L2 wave, □ heal, △ awaken, R3 lock on, ✕ rest<br>
 Keyboard: click to capture mouse, WASD, click attacks, Space dodge, F parry, Q wave, H heal, R awaken, T lock on, E rest</p>
+<script>addEventListener('error',e=>document.body.insertAdjacentHTML('afterbegin','<p style="color:#ff8a80">Game error: '+e.message+'</p>'))</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="game.js"></script>
 </body>
